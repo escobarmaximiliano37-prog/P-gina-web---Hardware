@@ -1,0 +1,118 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estructura general del cuerpo */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f6;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* Header y navegación */
+header {
+    background-color: #1a1a1a;
+    padding: 0.5rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+header h1 {
+    color: white;
+}
+
+/* Lista de navegación */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0.5rem;
+    gap: 1rem;
+}
+
+/* Estilos de los enlaces */
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover {
+    color: black;
+    transform: scale(1.15);
+}
+
+/* Main */
+main {
+    padding: 2rem 10rem;
+    margin-top: 7rem;
+}
+
+/* Tarjetas */
+.tarjeta {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    scroll-margin-top: 9rem;
+}
+
+.tarjeta h2 {
+    margin-bottom: 1rem;
+    color: rgb(30, 38, 46);
+}
+
+/* Imagen CPU */
+img.procesador {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(20, 7, 7);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+footer small {
+    font-size: 1rem;
+}
+
+/* Botones de enlaces */
+.btn-amd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(78, 77, 77);
+    color: white;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    text-decoration: none;
+    border-radius: 100%;
+    transition: transform 0.2s;
+}
+
+.btn-amd:hover {
+    transform: scale(1.2);
+}
